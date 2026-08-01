@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Vinyl disc background -->
+    <path
+        android:pathData="M54,24A30,30 0 1,0 84,54A30,30 0 0,0 54,24Z"
+        android:fillColor="#12121E"
+        android:strokeWidth="2"
+        android:strokeColor="#FF4E00" />
+    <path
+        android:pathData="M54,34A20,20 0 1,0 74,54A20,20 0 0,0 54,34Z"
+        android:strokeWidth="1"
+        android:strokeColor="#33FFFFFF" />
+    <path
+        android:pathData="M54,42A12,12 0 1,0 66,54A12,12 0 0,0 54,42Z"
+        android:fillColor="#4F46E5" />
+    <path
+        android:pathData="M54,50A4,4 0 1,0 58,54A4,4 0 0,0 54,50Z"
+        android:fillColor="#FFFFFF" />
+    <!-- Play Triangle -->
+    <path
+        android:pathData="M50,46L62,54L50,62Z"
+        android:fillColor="#FFFFFF" />
+</vector>
