@@ -1,6 +1,6 @@
 {
   "name": "KPlay",
-  "description": "Glassmorphic VisionOS music player with AI mood playlists, 10-band EQ, synced lyrics & local audio scanner.",
+  "description": "A futuristic VisionOS-inspired local music player with AMOLED glassmorphism UI.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
